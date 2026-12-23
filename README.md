@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Rumana Tabassum
 
-<!--
-**Rumana1801/Rumana1801** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.S. Computer Science graduate from Clarkson University with interests in software engineering, backend development, and distributed systems.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Former Research Assistant at Clarkson University
+- Hands-on experience in full-stack development, client-server applications, and AI model evaluation
+- Currently strengthening my software engineering and cloud computing skills
+- Open to full-time Software Engineer opportunities
+
+## Technical Skills
+
+- **Languages:** Python, Java, C, C++, SQL, JavaScript, TypeScript, Rust
+- **Web Development:** React, Node.js, Express.js, Flask, HTML, CSS
+- **Databases:** MySQL, SQLite
+- **AI/ML:** PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy
+- **Tools:** Git, GitHub, Ubuntu
+- **Core Concepts:** DSA, OOP, REST APIs, Multithreading, Distributed Systems
+
+## Selected Projects
+
+- Multilanguage Algorithm Performance Analyzer using Agentic AI
+- Distributed Tic-Tac-Toe
+- Diabetes Health Indicators – Multiclass Classification Study
+
+## Connect with Me
+
+[LinkedIn](https://www.linkedin.com/in/rumana-tabassum18/)
+
