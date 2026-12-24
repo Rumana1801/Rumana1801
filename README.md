@@ -20,7 +20,7 @@ M.S. Computer Science graduate from Clarkson University with interests in softwa
 
 ## Selected Projects
 
-- Multilanguage Algorithm Performance Analyzer using Agentic AI
+- Multilanguage Algorithm Performance Analyzer](https://github.com/Rumana1801/algorithm-performance-analyzer
 - Distributed Tic-Tac-Toe
 - Diabetes Health Indicators – Multiclass Classification Study
 
