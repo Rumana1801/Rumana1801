@@ -1,15 +1,17 @@
-# Hi, I'm Rumana Tabassum
+# Hi there! 👋 I'm Rumana Tabassum
 
 M.S. Computer Science graduate from Clarkson University with interests in software engineering, backend development, and distributed systems.
 
-## About Me
+## 👩‍💻 About Me
 
-- Former Research Assistant at Clarkson University
-- Hands-on experience in full-stack development, client-server applications, and AI model evaluation
-- Currently strengthening my software engineering and cloud computing skills
-- Open to full-time Software Engineer opportunities
+- 🎓 M.S. Computer Science, Clarkson University
+- 🔬 Former Research Assistant at Clarkson University
+- 💻 Interested in Software Engineering, Backend Development and AI/ML
+- 🌱 Currently strengthening my software engineering and cloud computing skills
+- 📍 Dallas–Fort Worth, Texas
+- 💼 Open to full-time opportunities
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 - **Languages:** Python, Java, C, C++, SQL, JavaScript, TypeScript, Rust
 - **Web Development:** React, Node.js, Express.js, Flask, HTML, CSS
@@ -18,12 +20,12 @@ M.S. Computer Science graduate from Clarkson University with interests in softwa
 - **Tools:** Git, GitHub, Ubuntu
 - **Core Concepts:** DSA, OOP, REST APIs, Multithreading, Distributed Systems
 
-## Selected Projects
+## 🚀 Selected Projects
 
-- Multilanguage Algorithm Performance Analyzer](https://github.com/Rumana1801/algorithm-performance-analyzer
+- [Multilanguage Algorithm Performance Analyzer](https://github.com/Rumana1801/algorithm-performance-analyzer)
 - Distributed Tic-Tac-Toe
-- Diabetes Health Indicators – Multiclass Classification(https://github.com/Rumana1801/diabetes-health-indicators)
-## Connect with Me
+- [Diabetes Health Indicators – Multiclass Classification](https://github.com/Rumana1801/diabetes-health-indicators)
 
-[LinkedIn](https://www.linkedin.com/in/rumana-tabassum18/)
+## 📫 Connect with Me
 
+- [LinkedIn](https://www.linkedin.com/in/rumana-tabassum18/)
